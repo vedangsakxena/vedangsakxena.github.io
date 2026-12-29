@@ -1,30 +1,30 @@
-# vedang-portfolio
+# vedangsakxena.com
 
-Static portfolio site: `index.html` plus `Vedang_Sakxena_Resume.pdf`. No build step, no server.
+Personal portfolio of Vedang Sakxena, embedded software engineer. Static site hosted on GitHub Pages.
 
-## Go live (GitHub Pages, free)
+## Structure
 
-1. Create a public repo named `vedangsakxena.github.io` on GitHub.
-2. Upload or push these files to the `main` branch:
-   ```bash
-   git init && git add . && git commit -m "Portfolio site"
-   git branch -M main
-   git remote add origin https://github.com/vedangsakxena/vedangsakxena.github.io.git
-   git push -u origin main
-   ```
-3. In the repo: Settings > Pages > Source: "Deploy from a branch", branch `main`, folder `/ (root)`.
-4. After a minute the site is live at `https://vedangsakxena.github.io`.
+- `src/*.html`: page content (edit these)
+- `build.py`: adds the shared head, navigation and footer, and writes the pages, `sitemap.xml` and `robots.txt` to the repo root
+- `assets/style.css`, `assets/main.js`: shared styles, theme toggle, mobile menu, project filter
+- `Vedang_Sakxena_Resume.pdf`: resume linked across the site
 
-## Custom domain (optional, about $10 to $15 a year)
-
-1. Buy the domain (for example at Cloudflare Registrar) and turn on auto-renew.
-2. In DNS, add a `CNAME` record: `www` -> `vedangsakxena.github.io`, and four `A` records for the apex (`@`):
-   `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`.
-   If you use Cloudflare DNS, set these records to "DNS only" (gray cloud).
-3. In the repo: Settings > Pages > Custom domain: enter the domain, save, then tick "Enforce HTTPS" once the certificate is issued.
+Color coding, used on every page:
+green = firmware and RTOS, blue = drivers and Linux, violet = on-device AI, amber = wireless, IoT and mobile, pink = research.
 
 ## Edit
 
-- Replace `vedangsakxena` in `index.html` with your GitHub username.
-- To update the resume, replace `Vedang_Sakxena_Resume.pdf` with the same file name and push.
-- Any push to `main` redeploys automatically.
+```bash
+python3 build.py
+git add -A && git commit -m "Update site" && git push
+```
+
+## Custom domain: vedangsakxena.com
+
+1. Buy `vedangsakxena.com` (for example at Cloudflare Registrar) and turn on auto-renew.
+2. DNS records:
+   - `A` records for `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+   - `CNAME` record: `www` -> `vedangsakxena.github.io`
+   - On Cloudflare, set these to "DNS only" (gray cloud).
+3. Repo Settings > Pages > Custom domain: `vedangsakxena.com` > Save. GitHub adds a `CNAME` file to the repo.
+4. Once the certificate is issued, tick "Enforce HTTPS".

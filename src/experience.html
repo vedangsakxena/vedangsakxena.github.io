@@ -1,0 +1,62 @@
+<!-- title: Experience | Vedang Sakxena -->
+<!-- desc: Work history of Vedang Sakxena: embedded AI at Hitachi America, SoC drivers at MosChip, FreeRTOS firmware at Recordent, and Android at Lava International. -->
+<header class="page-head"><div class="wrap">
+<span class="kicker">Experience</span>
+<h1>Where I've shipped</h1>
+<p class="lead">From Android apps to SoC drivers to neural models on microcontrollers, each role moved me closer to the hardware.</p>
+<div class="legend" style="margin-top:22px"><span class="tag t-ai">On-device AI</span><span class="tag t-fw">Firmware and RTOS</span><span class="tag t-drv">Drivers and Linux</span><span class="tag t-iot">Mobile and IoT</span></div>
+</div></header>
+
+<section><div class="wrap">
+<div class="tl">
+
+<div class="job" style="--c:var(--ai)">
+<div class="when">June 2026 - December 2026 · Santa Clara, CA</div>
+<h3>Hitachi America, Ltd.</h3>
+<div class="role">Embedded AI Engineer</div>
+<ul>
+<li>Ported a neural text-to-speech system onto an STM32N6 (ARM Cortex-M55) with an on-chip NPU; the work was selected for showcase at a Hitachi technology event in Japan.</li>
+<li>Trained the acoustic model in PyTorch on CUDA, rewriting its loss to recover pitch accuracy, then deployed it to the NPU.</li>
+<li>Brought up the board, writing SPI, I2C, UART, USB, and GPIO drivers in C and debugging with JTAG, SWD, and a logic analyzer.</li>
+<li>Designed a real-time pipeline across 5 FreeRTOS tasks with double-buffered DMA streaming, message queues, and priority-inheritance mutexes.</li>
+<li>Root-caused an intermittent DMA buffer-swap race that breakpoints masked, using timestamped tracing; verified the fix with soak tests.</li>
+</ul>
+<div class="meta"><span class="tag t-ai">NPU</span><span class="tag t-ai">PyTorch</span><span class="tag t-fw">FreeRTOS</span><span class="tag t-fw">DMA</span><span class="tag t-drv">Board bring-up</span></div>
+</div>
+
+<div class="job" style="--c:var(--fw)">
+<div class="when">May 2024 - August 2024 · Hyderabad, India</div>
+<h3>MosChip Technologies</h3>
+<div class="role">Embedded Software Engineer</div>
+<ul>
+<li>Built PCIe, SPI, I2C, and UART drivers on a custom SoC; validated hardware on FPGA at 95 percent first pass.</li>
+<li>Cut driver latency by 25 percent by moving work from the interrupt handler into a queue-fed task.</li>
+<li>Raised efficiency by 15 percent and cut power by 10 percent by co-designing interrupt, DMA, and memory-mapped I/O paths.</li>
+<li>Built debug tooling around oscilloscopes, logic analyzers, JTAG, and GDB, cutting recurring issue-resolution time by 30 percent.</li>
+</ul>
+<div class="meta"><span class="tag t-drv">PCIe</span><span class="tag t-drv">SPI · I2C · UART</span><span class="tag t-fw">ISR design</span><span class="tag t-drv">FPGA</span></div>
+</div>
+
+<div class="job" style="--c:var(--drv)">
+<div class="when">September 2022 - May 2023 · Hyderabad, India</div>
+<h3>Recordent Pvt. Ltd.</h3>
+<div class="role">Embedded Software Engineer</div>
+<ul>
+<li>Built FreeRTOS firmware and GPIO, I2C, SPI, and UART drivers in C on ARM Cortex-M, fixing timing and concurrency bugs.</li>
+</ul>
+<div class="meta"><span class="tag t-fw">FreeRTOS</span><span class="tag t-drv">ARM Cortex-M</span></div>
+</div>
+
+<div class="job" style="--c:var(--iot)">
+<div class="when">May 2021 - April 2022 · Mumbai, India</div>
+<h3>Lava International</h3>
+<div class="role">Software Engineer</div>
+<ul>
+<li>Built a multi-threaded Android app that cut transaction time by 50 percent and raised engagement by 40 percent.</li>
+</ul>
+<div class="meta"><span class="tag t-iot">Android</span><span class="tag t-iot">Multi-threading</span></div>
+</div>
+
+</div>
+<div class="btns"><a class="btn primary" href="Vedang_Sakxena_Resume.pdf" target="_blank" rel="noopener">Download full resume</a><a class="btn" href="projects.html">See projects</a></div>
+</div></section>

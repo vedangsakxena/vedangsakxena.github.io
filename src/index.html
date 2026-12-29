@@ -1,0 +1,67 @@
+<!-- title: Vedang Sakxena | Embedded Software Engineer -->
+<!-- desc: Vedang Sakxena, embedded software engineer in San Jose. Firmware, device drivers, RTOS, and on-device AI in C and C++ on ARM microcontrollers and custom SoCs. -->
+<header class="hero"><div class="wrap hero-grid">
+<div>
+<span class="kicker">Embedded software engineer · San Jose, CA</span>
+<h1>I make hardware <span>think in real time.</span></h1>
+<p class="lead">I write <b>firmware, device drivers, and real-time software in C and C++</b> on ARM microcontrollers and custom SoCs, and I bring neural models down onto the chips they run on.</p>
+<div class="btns">
+<a class="btn primary" href="projects.html">See my work</a>
+<a class="btn" href="Vedang_Sakxena_Resume.pdf" target="_blank" rel="noopener">Download resume</a>
+<a class="btn" href="contact.html">Get in touch</a>
+</div>
+</div>
+<div class="board" aria-label="Status panel summarizing recent work">
+<div class="bar"><i></i><i></i><i></i></div>
+<div class="row"><span>target</span><span>STM32N6 · Cortex-M55 + NPU</span></div>
+<div class="row"><span>rtos</span><span>FreeRTOS · 5 tasks</span></div>
+<div class="row"><span>audio path</span><span>double-buffered DMA</span></div>
+<div class="row"><span>model</span><span>neural TTS on NPU</span></div>
+<div class="row"><span>buffer-swap race</span><span class="ok">● fixed, soak-tested</span></div>
+<div class="row"><span>showcase</span><span class="ok">● Hitachi event, Japan</span></div>
+</div>
+</div></header>
+
+<section class="band"><div class="wrap">
+<div class="stats">
+<div class="stat fw"><b>25%</b><span>lower driver latency at MosChip</span></div>
+<div class="stat drv"><b>95%</b><span>first-pass FPGA validation</span></div>
+<div class="stat ai"><b>30%</b><span>faster issue resolution from my debug tooling</span></div>
+<div class="stat iot"><b>10%</b><span>lower SoC power through HW and SW co-design</span></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<span class="kicker">What I work on</span>
+<h2>Five areas, one through-line: software that touches silicon.</h2>
+<p class="lead">Every project on this site is tagged with the area it belongs to, so you can find the work that matches your team.</p>
+<div class="grid" style="margin-top:34px">
+<div class="card" data-cat="fw"><span class="tag t-fw">Firmware and RTOS</span><p>Bare-metal and FreeRTOS firmware, scheduling, ISRs, IPC, and concurrency bugs that only show up under load.</p></div>
+<div class="card" data-cat="drv"><span class="tag t-drv">Drivers and Linux</span><p>SPI, I2C, UART, USB, PCIe, and GPIO drivers on custom SoCs, plus Linux kernel modules.</p></div>
+<div class="card" data-cat="ai"><span class="tag t-ai">On-device AI</span><p>Training models in PyTorch on CUDA and deploying them to NPUs on memory-constrained microcontrollers.</p></div>
+<div class="card" data-cat="iot"><span class="tag t-iot">Wireless and IoT</span><p>Bluetooth LE, Wi-Fi, and MQTT firmware for connected devices on ESP32.</p></div>
+<div class="card" data-cat="res"><span class="tag t-res">Research</span><p>Published deep learning research on gait recognition from video sequences.</p></div>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<span class="kicker">Featured case study</span>
+<div class="split" style="align-items:center">
+<div>
+<h2>Neural speech on a microcontroller</h2>
+<p class="lead">A text-to-speech model taken from GPU training all the way down to a Cortex-M55 with an NPU, with a real-time audio path that has to stay stable for hours.</p>
+<div class="btns"><a class="btn primary" href="neural-speech.html">Read the case study</a></div>
+</div>
+<div class="story" style="grid-template-columns:1fr">
+<div style="--c:var(--ai)"><b>train</b>PyTorch on CUDA, loss rewritten to recover pitch accuracy.</div>
+<div style="--c:var(--fw)"><b>deploy</b>Model on the NPU, audio through 5 FreeRTOS tasks and DMA.</div>
+<div style="--c:var(--drv)"><b>debug</b>A race that hid from breakpoints, found by tracing.</div>
+</div>
+</div>
+</div></section>
+
+<section class="cta"><div class="wrap">
+<h2>Building firmware for real hardware?</h2>
+<p class="lead" style="margin:0 auto">I'm open to embedded, firmware, and on-device AI roles in the Bay Area or remote.</p>
+<div class="btns"><a class="btn primary" href="contact.html">Contact me</a><a class="btn" href="experience.html">View experience</a></div>
+</div></section>
