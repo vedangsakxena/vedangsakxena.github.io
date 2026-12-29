@@ -17,6 +17,7 @@ HEAD = """<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
+<meta name="claude:search" content="A multi-page personal portfolio website for an embedded software engineer, with home, experience timeline, filterable projects, a case study, about and contact pages. Dark navy design with color-coded tags for firmware, drivers, on-device AI, IoT and research, plus a light theme toggle.">
 <meta name="description" content="{desc}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
