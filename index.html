@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vedang Sakxena | Embedded Software Engineer</title>
+<meta name="claude:search" content="A one-page personal portfolio website for an embedded software engineer. Visitors scroll through experience, project cards, skills, education and contact links. Dark navy design with mint accents and monospace labels, like a developer resume site.">
+
+<meta name="description" content="Vedang Sakxena, embedded software engineer. Firmware, device drivers, RTOS, and on-device AI in C and C++ on ARM microcontrollers and custom SoCs.">
+<meta property="og:title" content="Vedang Sakxena | Embedded Software Engineer">
+<meta property="og:description" content="Firmware, device drivers, RTOS, and on-device AI in C and C++.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230b1220'/><text x='16' y='22' font-family='monospace' font-size='16' fill='%2338e0b0' text-anchor='middle'>VS</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b1220;--panel:#111a2e;--line:#1f2b45;--text:#e6ebf5;--muted:#93a0b8;--accent:#38e0b0;--accent2:#7aa7ff;--mono:"IBM Plex Mono",ui-monospace,monospace;--sans:"IBM Plex Sans",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.65;font-size:17px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:10;background:rgba(11,18,32,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+nav .logo{font-family:var(--mono);color:var(--text);font-weight:500}
+nav .logo span{color:var(--accent)}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:15px}
+nav ul a{color:var(--muted)}
+nav ul a:hover{color:var(--text);text-decoration:none}
+header{padding:96px 0 72px;border-bottom:1px solid var(--line);background:radial-gradient(circle at 85% 20%,rgba(56,224,176,.08),transparent 45%),linear-gradient(rgba(31,43,69,.45) 1px,transparent 1px) 0 0/100% 40px}
+.tag{font-family:var(--mono);font-size:14px;color:var(--accent);margin-bottom:14px}
+h1{font-size:clamp(38px,6vw,60px);line-height:1.08;margin:0 0 18px;font-weight:600;letter-spacing:-.02em}
+.lede{font-size:20px;color:var(--muted);max-width:680px;margin:0 0 30px}
+.lede b{color:var(--text);font-weight:500}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{font-family:var(--mono);font-size:14px;padding:11px 18px;border:1px solid var(--line);border-radius:8px;color:var(--text);background:var(--panel)}
+.btn:hover{border-color:var(--accent);text-decoration:none}
+.btn.primary{background:var(--accent);color:#05231a;border-color:var(--accent);font-weight:500}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
+.stat{border-left:2px solid var(--accent);padding:4px 0 4px 14px}
+.stat b{display:block;font-family:var(--mono);font-size:26px;font-weight:500}
+.stat span{color:var(--muted);font-size:14px}
+section{padding:80px 0;border-bottom:1px solid var(--line)}
+h2{font-family:var(--mono);font-size:15px;font-weight:500;color:var(--accent);margin:0 0 8px;letter-spacing:.04em}
+h2+p.sub{font-size:28px;font-weight:600;margin:0 0 40px;letter-spacing:-.01em}
+.job{display:grid;grid-template-columns:200px 1fr;gap:28px;padding:26px 0;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:none}
+.when{font-family:var(--mono);font-size:13px;color:var(--muted)}
+.job h3{margin:0;font-size:20px;font-weight:600}
+.job .role{color:var(--accent2);font-size:15px;margin-bottom:10px}
+.job ul{margin:0;padding-left:18px;color:#c9d2e3}
+.job li{margin:6px 0}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px;display:flex;flex-direction:column}
+.card:hover{border-color:#2d3d60}
+.card .kind{font-family:var(--mono);font-size:12px;color:var(--muted);margin-bottom:8px}
+.card h3{margin:0 0 10px;font-size:19px;font-weight:600}
+.card p{margin:0 0 16px;color:#c9d2e3;font-size:15.5px}
+.card .chips{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-family:var(--mono);font-size:12px;color:var(--accent);background:rgba(56,224,176,.08);border:1px solid rgba(56,224,176,.2);padding:3px 8px;border-radius:5px}
+.card.feature{grid-column:1/-1;border-color:rgba(56,224,176,.35)}
+.story{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:4px 0 18px}
+.story div{border-top:1px solid var(--line);padding-top:10px;font-size:14.5px;color:#c9d2e3}
+.story b{display:block;font-family:var(--mono);font-size:12px;color:var(--accent2);font-weight:500;margin-bottom:4px}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.skill h3{font-family:var(--mono);font-size:13px;color:var(--muted);font-weight:500;margin:0 0 10px}
+.skill p{margin:0;font-size:15.5px;color:#c9d2e3}
+.edu{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.contact{text-align:center;border-bottom:none}
+.contact p.big{font-size:30px;font-weight:600;margin:0 0 12px}
+.contact .btns{justify-content:center;margin-top:24px}
+footer{padding:28px 0;text-align:center;color:var(--muted);font-family:var(--mono);font-size:13px}
+@media(max-width:760px){nav ul{display:none}.stats{grid-template-columns:repeat(2,1fr)}.job{grid-template-columns:1fr;gap:6px}.grid,.skills,.edu,.story{grid-template-columns:1fr}header{padding:64px 0 48px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="#top">vedang<span>@</span>firmware:~$</a>
+<ul><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<header id="top"><div class="wrap">
+<div class="tag">// embedded software engineer, san jose ca</div>
+<h1>Vedang Sakxena</h1>
+<p class="lede">I write <b>firmware, device drivers, and real-time software in C and C++</b> on ARM microcontrollers and custom SoCs, and I bring neural models down onto the hardware they run on.</p>
+<div class="btns">
+<a class="btn primary" href="Vedang_Sakxena_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+<a class="btn" href="mailto:vedang.sakxena.work@gmail.com">Email</a>
+<a class="btn" href="https://linkedin.com/in/vedangsakxena05" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="https://github.com/vedangsakxena" target="_blank" rel="noopener">GitHub</a>
+</div>
+<div class="stats">
+<div class="stat"><b>25%</b><span>lower driver latency</span></div>
+<div class="stat"><b>95%</b><span>first-pass FPGA validation</span></div>
+<div class="stat"><b>30%</b><span>faster issue resolution</span></div>
+<div class="stat"><b>3.9</b><span>MS GPA, Computer Eng.</span></div>
+</div>
+</div></header>
+
+<section id="experience"><div class="wrap">
+<h2>01 / experience</h2><p class="sub">Where I've shipped</p>
+
+<div class="job"><div class="when">Jun 2026 - Dec 2026</div><div>
+<h3>Hitachi America, Ltd.</h3><div class="role">Embedded AI Engineer, Santa Clara, CA</div>
+<ul>
+<li>Ported a neural text-to-speech system onto an STM32N6 (ARM Cortex-M55) with an on-chip NPU; the work was selected for showcase at a Hitachi technology event in Japan.</li>
+<li>Trained the acoustic model in PyTorch on CUDA, rewriting its loss to recover pitch accuracy, then deployed it to the NPU.</li>
+<li>Designed a real-time pipeline across 5 FreeRTOS tasks with double-buffered DMA streaming, message queues, and priority-inheritance mutexes.</li>
+<li>Root-caused an intermittent DMA buffer-swap race that breakpoints masked, using timestamped tracing and soak tests.</li>
+</ul></div></div>
+
+<div class="job"><div class="when">May 2024 - Aug 2024</div><div>
+<h3>MosChip Technologies</h3><div class="role">Embedded Software Engineer, Hyderabad, India</div>
+<ul>
+<li>Built PCIe, SPI, I2C, and UART drivers on a custom SoC; validated hardware on FPGA at 95 percent first pass.</li>
+<li>Cut driver latency 25 percent by moving work from the ISR to a queue-fed task.</li>
+<li>Raised efficiency 15 percent and cut power 10 percent through interrupt, DMA, and MMIO co-design.</li>
+<li>Built debug tooling around scopes, logic analyzers, JTAG, and GDB, cutting issue-resolution time 30 percent.</li>
+</ul></div></div>
+
+<div class="job"><div class="when">Sep 2022 - May 2023</div><div>
+<h3>Recordent Pvt. Ltd.</h3><div class="role">Embedded Software Engineer, Hyderabad, India</div>
+<ul><li>Built FreeRTOS firmware and GPIO, I2C, SPI, and UART drivers in C on ARM Cortex-M, fixing timing and concurrency bugs.</li></ul></div></div>
+
+<div class="job"><div class="when">May 2021 - Apr 2022</div><div>
+<h3>Lava International</h3><div class="role">Software Engineer, Mumbai, India</div>
+<ul><li>Built a multi-threaded Android app that cut transaction time 50 percent and raised engagement 40 percent.</li></ul></div></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<h2>02 / projects</h2><p class="sub">Things I've built and debugged</p>
+<div class="grid">
+
+<div class="card feature">
+<div class="kind">featured / hitachi america</div>
+<h3>Neural speech on a microcontroller</h3>
+<p>Taking a text-to-speech model from GPU training all the way down to a memory-constrained Cortex-M55 with an NPU, then keeping the audio path stable in real time.</p>
+<div class="story">
+<div><b>problem</b>Speech synthesis normally needs a phone-class processor, not a microcontroller with kilobytes to spare.</div>
+<div><b>approach</b>Retrained the acoustic model, deployed it to the NPU, and fed audio through a 5-task FreeRTOS pipeline with double-buffered DMA.</div>
+<div><b>hardest bug</b>An intermittent buffer-swap race that vanished under breakpoints. Found it with timestamped tracing, fixed the sync, proved it with soak tests.</div>
+</div>
+<div class="chips"><span class="chip">C</span><span class="chip">FreeRTOS</span><span class="chip">STM32N6</span><span class="chip">NPU</span><span class="chip">DMA</span><span class="chip">PyTorch</span><span class="chip">CUDA</span></div>
+</div>
+
+<div class="card"><div class="kind">embedded linux</div>
+<h3>Linux kernel character device driver</h3>
+<p>Kernel module on a BeagleBone Black with file_operations, ioremap, sysfs, ioctl, and workqueue-deferred interrupts. Found and fixed a race under stress testing.</p>
+<div class="chips"><span class="chip">C</span><span class="chip">Linux kernel</span><span class="chip">Cortex-A8</span></div></div>
+
+<div class="card"><div class="kind">real-time systems</div>
+<h3>RTOS scheduling and IPC system</h3>
+<p>Preemptive priority scheduling for multi-sensor processing on STM32, with queue and semaphore IPC and ISR-to-task notifications that keep interrupt latency bounded.</p>
+<div class="chips"><span class="chip">C</span><span class="chip">FreeRTOS</span><span class="chip">Cortex-M4</span></div></div>
+
+<div class="card"><div class="kind">iot / wireless</div>
+<h3>Smart home IoT platform</h3>
+<p>Firmware for smart locks, lighting, and sensors over Bluetooth LE, Wi-Fi, and MQTT on ESP32, with one FreeRTOS task per protocol.</p>
+<div class="chips"><span class="chip">C</span><span class="chip">ESP32</span><span class="chip">BLE</span><span class="chip">MQTT</span></div></div>
+
+<div class="card"><div class="kind">research / published</div>
+<h3>Gait recognition with deep learning</h3>
+<p>Trained a CNN on 20,000+ gait images from video sequences for person identification. Published in the Harbin Engineering Journal.</p>
+<div class="chips"><span class="chip">Python</span><span class="chip">CNN</span><span class="chip">Computer vision</span></div></div>
+
+</div></div></section>
+
+<section id="skills"><div class="wrap">
+<h2>03 / skills</h2><p class="sub">What I work with</p>
+<div class="skills">
+<div class="skill"><h3>languages</h3><p>C, C++, Python, Shell, Verilog, ARM assembly (reading and debug)</p></div>
+<div class="skill"><h3>rtos and os</h3><p>FreeRTOS, bare-metal, Embedded Linux, kernel modules, ISRs, scheduling, IPC</p></div>
+<div class="skill"><h3>drivers and buses</h3><p>SPI, I2C, UART, USB, PCIe, GPIO, ADC, DMA, memory-mapped I/O</p></div>
+<div class="skill"><h3>platforms</h3><p>ARM Cortex-M55, M4, A8, STM32N6, ESP32, custom SoCs, FPGA, board bring-up</p></div>
+<div class="skill"><h3>on-device ai</h3><p>NPU deployment, neural TTS, PyTorch, CUDA, real-time audio, DSP</p></div>
+<div class="skill"><h3>debug</h3><p>JTAG, SWD, GDB, logic analyzers, oscilloscopes, tracing, soak testing</p></div>
+</div></div></section>
+
+<section id="education"><div class="wrap">
+<h2>04 / education</h2><p class="sub">Background</p>
+<div class="edu">
+<div class="card"><div class="kind">2023 - 2025</div><h3>MS, Computer Engineering</h3><p>San Francisco State University, GPA 3.9</p></div>
+<div class="card"><div class="kind">2018 - 2022</div><h3>BTech, Electronics and Telecommunication</h3><p>NMIMS University, Mumbai, GPA 3.7</p></div>
+</div></div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+<h2>05 / contact</h2>
+<p class="big">Building firmware for real hardware? Let's talk.</p>
+<p style="color:var(--muted);margin:0">Open to embedded, firmware, and on-device AI roles in the Bay Area or remote.</p>
+<div class="btns">
+<a class="btn primary" href="mailto:vedang.sakxena.work@gmail.com">vedang.sakxena.work@gmail.com</a>
+<a class="btn" href="https://linkedin.com/in/vedangsakxena05" target="_blank" rel="noopener">LinkedIn</a>
+</div></div></section>
+
+<footer>© <span id="y"></span> Vedang Sakxena</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
