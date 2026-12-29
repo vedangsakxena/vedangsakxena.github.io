@@ -1,6 +1,6 @@
 <!-- title: Case study: Neural speech on a microcontroller | Vedang Sakxena -->
 <!-- desc: How Vedang Sakxena ported a neural text-to-speech system onto an STM32N6 microcontroller NPU at Hitachi America and debugged a DMA buffer-swap race. -->
-<header class="page-head"><div class="wrap">
+<header class="page-head"><div class="glow"><i></i><i></i></div><div class="dots"></div><div class="wrap">
 <a href="projects.html" style="font-size:14px">← All projects</a><br><br>
 <span class="tag t-ai">Case study · Hitachi America · 2026</span>
 <h1 style="margin-top:16px">Neural speech on a microcontroller</h1>
@@ -8,7 +8,7 @@
 </div></header>
 
 <section><div class="wrap">
-<div class="story">
+<div class="story reveal">
 <div style="--c:var(--ai)"><b>role</b>Embedded AI Engineer, from model training to firmware</div>
 <div style="--c:var(--fw)"><b>stack</b>C, FreeRTOS, STM32N6, NPU, DMA, PyTorch, CUDA</div>
 <div style="--c:var(--drv)"><b>outcome</b>Stable real-time speech on the board, shown at a Hitachi event</div>
@@ -17,7 +17,7 @@
 <div class="prose">
 <h2>The pipeline</h2>
 <p>Audio has to keep flowing while the model runs, so the system is split into stages that hand data to each other instead of waiting on each other.</p>
-<div class="flow"><span>text in</span><em>→</em><span style="border-color:var(--ai)">acoustic model on NPU</span><em>→</em><span style="border-color:var(--fw)">FreeRTOS tasks</span><em>→</em><span style="border-color:var(--drv)">double-buffered DMA</span><em>→</em><span>audio out</span></div>
+<img class="figure" src="assets/img/art-pipeline.svg" alt="Pipeline: text in, model on NPU, 5 RTOS tasks, double-buffered DMA, audio out">
 
 <h2>What I did</h2>
 <ol class="steps" style="--c:var(--ai)">
@@ -28,6 +28,7 @@
 </ol>
 
 <h2>The hardest bug</h2>
+<img class="figure" src="assets/img/art-fw.svg" alt="RTOS task timeline">
 <p>An intermittent glitch appeared at the moment the DMA swapped buffers. Every time I stopped the system with a breakpoint, the timing changed and the bug disappeared.</p>
 <p>So I stopped pausing the system and started recording it instead. I timestamped every buffer completion and every consumer handoff, then read the trace after a failure. It showed the consumer task reading a buffer at the same moment the DMA completion was handing it over: a race between the interrupt and the task. Fixing the synchronization closed it, and long soak tests confirmed it stayed closed.</p>
 <p>The lesson I carry into every project: when observing a system changes its timing, trace it instead of pausing it.</p>

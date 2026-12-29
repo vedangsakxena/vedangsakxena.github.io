@@ -21,6 +21,7 @@ HEAD = """<!DOCTYPE html>
 <meta name="description" content="{desc}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
+<meta property="og:image" content="{site}/assets/img/vedang.jpg">
 <meta property="og:url" content="{site}/{page}">
 <link rel="canonical" href="{site}/{page}">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2334d399'/><text x='16' y='21' font-family='monospace' font-size='14' font-weight='700' fill='%2304241a' text-anchor='middle'>VS</text></svg>">
@@ -28,11 +29,11 @@ HEAD = """<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
-<script>try{{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script>
+<script>document.documentElement.classList.add('js');(function(){{var t=null;try{{t=localStorage.getItem('theme')}}catch(e){{}}if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t)document.documentElement.dataset.theme=t}})()</script>
 </head>
 <body>
 <nav class="nav"><div class="wrap">
-<a class="brand" href="index.html"><i>VS</i>Vedang Sakxena</a>
+<a class="brand" href="index.html">Vedang Sakxena</a>
 <div style="display:flex;gap:8px;align-items:center">
 <div class="links" id="links">
 <a href="index.html">Home</a><a href="experience.html">Experience</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="contact.html">Contact</a>

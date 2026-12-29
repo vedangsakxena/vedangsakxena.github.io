@@ -8,6 +8,7 @@
 <meta name="description" content="Vedang Sakxena, embedded software engineer in San Jose. Firmware, device drivers, RTOS, and on-device AI in C and C++ on ARM microcontrollers and custom SoCs.">
 <meta property="og:title" content="Vedang Sakxena | Embedded Software Engineer">
 <meta property="og:description" content="Vedang Sakxena, embedded software engineer in San Jose. Firmware, device drivers, RTOS, and on-device AI in C and C++ on ARM microcontrollers and custom SoCs.">
+<meta property="og:image" content="https://vedangsakxena.com/assets/img/vedang.jpg">
 <meta property="og:url" content="https://vedangsakxena.com/">
 <link rel="canonical" href="https://vedangsakxena.com/">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2334d399'/><text x='16' y='21' font-family='monospace' font-size='14' font-weight='700' fill='%2304241a' text-anchor='middle'>VS</text></svg>">
@@ -15,11 +16,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
-<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>document.documentElement.classList.add('js');(function(){var t=null;try{t=localStorage.getItem('theme')}catch(e){}if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t)document.documentElement.dataset.theme=t})()</script>
 </head>
 <body>
 <nav class="nav"><div class="wrap">
-<a class="brand" href="index.html"><i>VS</i>Vedang Sakxena</a>
+<a class="brand" href="index.html">Vedang Sakxena</a>
 <div style="display:flex;gap:8px;align-items:center">
 <div class="links" id="links">
 <a href="index.html">Home</a><a href="experience.html">Experience</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="contact.html">Contact</a>
@@ -27,69 +28,84 @@
 <button class="icon-btn" id="theme" aria-label="Switch light or dark theme">☀</button>
 <button class="icon-btn menu" id="menu" aria-label="Open menu">☰</button>
 </div></div></nav>
-<header class="hero"><div class="wrap hero-grid">
+<header class="hero">
+<div class="glow"><i></i><i></i><i></i></div><div class="dots"></div>
+<div class="wrap hero-grid">
 <div>
-<span class="kicker">Embedded software engineer · San Jose, CA</span>
-<h1>I make hardware <span>think in real time.</span></h1>
-<p class="lead">I write <b>firmware, device drivers, and real-time software in C and C++</b> on ARM microcontrollers and custom SoCs, and I bring neural models down onto the chips they run on.</p>
+<span class="kicker">Open to embedded and firmware roles · San Jose, CA</span>
+<h1>I make hardware <span class="grad">think in real time.</span></h1>
+<p class="lead" style="margin-top:16px">I'm Vedang, an embedded software engineer. I write <b>firmware, device drivers, and real-time software in C and C++</b> on ARM microcontrollers and custom SoCs, and I bring neural models down onto the chips they run on.</p>
 <div class="btns">
-<a class="btn primary" href="projects.html">See my work</a>
+<a class="btn primary" href="projects.html">See my work →</a>
 <a class="btn" href="Vedang_Sakxena_Resume.pdf" target="_blank" rel="noopener">Download resume</a>
 <a class="btn" href="contact.html">Get in touch</a>
 </div>
+<div class="term" aria-label="Animated console log summarizing recent work"><div class="bar"><i></i><i></i><i></i></div><pre id="term"></pre></div>
 </div>
-<div class="board" aria-label="Status panel summarizing recent work">
-<div class="bar"><i></i><i></i><i></i></div>
-<div class="row"><span>target</span><span>STM32N6 · Cortex-M55 + NPU</span></div>
-<div class="row"><span>rtos</span><span>FreeRTOS · 5 tasks</span></div>
-<div class="row"><span>audio path</span><span>double-buffered DMA</span></div>
-<div class="row"><span>model</span><span>neural TTS on NPU</span></div>
-<div class="row"><span>buffer-swap race</span><span class="ok">● fixed, soak-tested</span></div>
-<div class="row"><span>showcase</span><span class="ok">● Hitachi event, Japan</span></div>
+<div class="portrait">
+<div class="ring"></div>
+<img src="assets/img/vedang.jpg" alt="Portrait of Vedang Sakxena" width="640" height="650">
+<div class="badge b1"><span class="live"></span>STM32N6 + NPU</div>
+<div class="badge b2">C · C++ · RTOS</div>
 </div>
 </div></header>
 
-<section class="band"><div class="wrap">
+<div class="marquee" aria-hidden="true"><div class="track">
+<span class="tag t-fw">FreeRTOS</span><span class="tag t-drv">Linux kernel</span><span class="tag t-ai">NPU deployment</span><span class="tag t-drv">PCIe</span><span class="tag t-fw">DMA</span><span class="tag t-iot">Bluetooth LE</span><span class="tag t-drv">SPI · I2C · UART</span><span class="tag t-ai">PyTorch · CUDA</span><span class="tag t-fw">ARM Cortex-M55</span><span class="tag t-iot">Wi-Fi · MQTT</span><span class="tag t-drv">FPGA</span><span class="tag t-res">Computer vision</span><span class="tag t-fw">JTAG · GDB</span><span class="tag t-ai">Neural TTS</span>
+<span class="tag t-fw">FreeRTOS</span><span class="tag t-drv">Linux kernel</span><span class="tag t-ai">NPU deployment</span><span class="tag t-drv">PCIe</span><span class="tag t-fw">DMA</span><span class="tag t-iot">Bluetooth LE</span><span class="tag t-drv">SPI · I2C · UART</span><span class="tag t-ai">PyTorch · CUDA</span><span class="tag t-fw">ARM Cortex-M55</span><span class="tag t-iot">Wi-Fi · MQTT</span><span class="tag t-drv">FPGA</span><span class="tag t-res">Computer vision</span><span class="tag t-fw">JTAG · GDB</span><span class="tag t-ai">Neural TTS</span>
+</div></div>
+
+<section><div class="wrap">
 <div class="stats">
-<div class="stat fw"><b>25%</b><span>lower driver latency at MosChip</span></div>
-<div class="stat drv"><b>95%</b><span>first-pass FPGA validation</span></div>
-<div class="stat ai"><b>30%</b><span>faster issue resolution from my debug tooling</span></div>
-<div class="stat iot"><b>10%</b><span>lower SoC power through HW and SW co-design</span></div>
+<div class="stat fw reveal"><b data-count="25" data-suffix="%">25%</b><span>lower driver latency at MosChip</span></div>
+<div class="stat drv reveal"><b data-count="95" data-suffix="%">95%</b><span>first-pass FPGA validation</span></div>
+<div class="stat ai reveal"><b data-count="30" data-suffix="%">30%</b><span>faster issue resolution from my debug tooling</span></div>
+<div class="stat iot reveal"><b data-count="10" data-suffix="%">10%</b><span>lower SoC power through HW and SW co-design</span></div>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<span class="kicker">What I work on</span>
+<h2 class="reveal">Software that touches silicon.</h2>
+<p class="lead reveal">Every project here is color coded by area, so you can find the work that matches your team.</p>
+<div class="grid" style="margin-top:30px">
+<div class="card area reveal" data-cat="fw"><div class="ico">RT</div><h3>Firmware and RTOS</h3><p>Bare-metal and FreeRTOS firmware, scheduling, ISRs, IPC, and concurrency bugs that only show up under load.</p></div>
+<div class="card area reveal" data-cat="drv"><div class="ico">IO</div><h3>Drivers and Linux</h3><p>SPI, I2C, UART, USB, PCIe, and GPIO drivers on custom SoCs, plus Linux kernel modules.</p></div>
+<div class="card area reveal" data-cat="ai"><div class="ico">AI</div><h3>On-device AI</h3><p>Training models in PyTorch on CUDA and deploying them to NPUs on memory-constrained microcontrollers.</p></div>
+<div class="card area reveal" data-cat="iot"><div class="ico">RF</div><h3>Wireless and IoT</h3><p>Bluetooth LE, Wi-Fi, and MQTT firmware for connected devices on ESP32.</p></div>
+<div class="card area reveal" data-cat="res"><div class="ico">CV</div><h3>Research</h3><p>Published deep learning research on gait recognition from video sequences.</p></div>
+<div class="card area reveal" style="--c:var(--muted)"><div class="ico">↗</div><h3>Everything else</h3><p>Android apps, Python tooling, and this website, built from scratch and deployed on every push.</p></div>
 </div>
 </div></section>
 
 <section><div class="wrap">
-<span class="kicker">What I work on</span>
-<h2>Five areas, one through-line: software that touches silicon.</h2>
-<p class="lead">Every project on this site is tagged with the area it belongs to, so you can find the work that matches your team.</p>
-<div class="grid" style="margin-top:34px">
-<div class="card" data-cat="fw"><span class="tag t-fw">Firmware and RTOS</span><p>Bare-metal and FreeRTOS firmware, scheduling, ISRs, IPC, and concurrency bugs that only show up under load.</p></div>
-<div class="card" data-cat="drv"><span class="tag t-drv">Drivers and Linux</span><p>SPI, I2C, UART, USB, PCIe, and GPIO drivers on custom SoCs, plus Linux kernel modules.</p></div>
-<div class="card" data-cat="ai"><span class="tag t-ai">On-device AI</span><p>Training models in PyTorch on CUDA and deploying them to NPUs on memory-constrained microcontrollers.</p></div>
-<div class="card" data-cat="iot"><span class="tag t-iot">Wireless and IoT</span><p>Bluetooth LE, Wi-Fi, and MQTT firmware for connected devices on ESP32.</p></div>
-<div class="card" data-cat="res"><span class="tag t-res">Research</span><p>Published deep learning research on gait recognition from video sequences.</p></div>
+<div class="split" style="align-items:center;gap:40px">
+<div class="reveal"><img class="figure" src="assets/img/art-ai.svg" alt="Illustration of a neural network feeding into an NPU chip"></div>
+<div class="reveal">
+<span class="kicker">Featured case study</span>
+<h2>Neural speech on a microcontroller</h2>
+<p class="lead">A text-to-speech model taken from GPU training down to a Cortex-M55 with an NPU, with a real-time audio path that stays stable for hours. Showcased at a Hitachi technology event in Japan.</p>
+<div class="btns"><a class="btn primary" href="neural-speech.html">Read the case study →</a></div>
+</div>
 </div>
 </div></section>
 
 <section class="band"><div class="wrap">
-<span class="kicker">Featured case study</span>
-<div class="split" style="align-items:center">
-<div>
-<h2>Neural speech on a microcontroller</h2>
-<p class="lead">A text-to-speech model taken from GPU training all the way down to a Cortex-M55 with an NPU, with a real-time audio path that has to stay stable for hours.</p>
-<div class="btns"><a class="btn primary" href="neural-speech.html">Read the case study</a></div>
-</div>
-<div class="story" style="grid-template-columns:1fr">
-<div style="--c:var(--ai)"><b>train</b>PyTorch on CUDA, loss rewritten to recover pitch accuracy.</div>
-<div style="--c:var(--fw)"><b>deploy</b>Model on the NPU, audio through 5 FreeRTOS tasks and DMA.</div>
-<div style="--c:var(--drv)"><b>debug</b>A race that hid from breakpoints, found by tracing.</div>
-</div>
+<span class="kicker">Where I've worked</span>
+<h2 class="reveal">From Android apps to silicon.</h2>
+<div class="grid" style="margin-top:26px;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))">
+<a class="card reveal" style="--c:var(--ai);flex-direction:row;align-items:center;color:var(--text)" href="experience.html"><span class="logo sm" data-mono="H"><img src="assets/logos/hitachi.png" alt="Hitachi logo"></span><span><b>Hitachi America</b><br><small style="color:var(--muted)">Embedded AI · 2026</small></span></a>
+<a class="card reveal" style="--c:var(--fw);flex-direction:row;align-items:center;color:var(--text)" href="experience.html"><span class="logo sm" data-mono="M"><img src="assets/logos/moschip.png" alt="MosChip logo"></span><span><b>MosChip</b><br><small style="color:var(--muted)">SoC drivers · 2024</small></span></a>
+<a class="card reveal" style="--c:var(--drv);flex-direction:row;align-items:center;color:var(--text)" href="experience.html"><span class="logo sm" data-mono="R"><img src="assets/logos/recordent.png" alt="Recordent logo"></span><span><b>Recordent</b><br><small style="color:var(--muted)">FreeRTOS · 2022-23</small></span></a>
+<a class="card reveal" style="--c:var(--iot);flex-direction:row;align-items:center;color:var(--text)" href="experience.html"><span class="logo sm" data-mono="L"><img src="assets/logos/lava.png" alt="Lava International logo"></span><span><b>Lava International</b><br><small style="color:var(--muted)">Android · 2021-22</small></span></a>
 </div>
 </div></section>
 
-<section class="cta"><div class="wrap">
-<h2>Building firmware for real hardware?</h2>
-<p class="lead" style="margin:0 auto">I'm open to embedded, firmware, and on-device AI roles in the Bay Area or remote.</p>
+<section class="cta">
+<div class="glow"><i></i><i></i></div>
+<div class="wrap" style="position:relative;z-index:1">
+<h2 class="reveal">Building firmware for real hardware?</h2>
+<p class="lead reveal">I'm open to embedded, firmware, and on-device AI roles in the Bay Area or remote.</p>
 <div class="btns"><a class="btn primary" href="contact.html">Contact me</a><a class="btn" href="experience.html">View experience</a></div>
 </div></section>
 

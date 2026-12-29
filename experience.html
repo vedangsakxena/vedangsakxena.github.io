@@ -8,6 +8,7 @@
 <meta name="description" content="Work history of Vedang Sakxena: embedded AI at Hitachi America, SoC drivers at MosChip, FreeRTOS firmware at Recordent, and Android at Lava International.">
 <meta property="og:title" content="Experience | Vedang Sakxena">
 <meta property="og:description" content="Work history of Vedang Sakxena: embedded AI at Hitachi America, SoC drivers at MosChip, FreeRTOS firmware at Recordent, and Android at Lava International.">
+<meta property="og:image" content="https://vedangsakxena.com/assets/img/vedang.jpg">
 <meta property="og:url" content="https://vedangsakxena.com/experience.html">
 <link rel="canonical" href="https://vedangsakxena.com/experience.html">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2334d399'/><text x='16' y='21' font-family='monospace' font-size='14' font-weight='700' fill='%2304241a' text-anchor='middle'>VS</text></svg>">
@@ -15,11 +16,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
-<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>document.documentElement.classList.add('js');(function(){var t=null;try{t=localStorage.getItem('theme')}catch(e){}if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)t='light';if(t)document.documentElement.dataset.theme=t})()</script>
 </head>
 <body>
 <nav class="nav"><div class="wrap">
-<a class="brand" href="index.html"><i>VS</i>Vedang Sakxena</a>
+<a class="brand" href="index.html">Vedang Sakxena</a>
 <div style="display:flex;gap:8px;align-items:center">
 <div class="links" id="links">
 <a href="index.html">Home</a><a href="experience.html">Experience</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="contact.html">Contact</a>
@@ -27,17 +28,19 @@
 <button class="icon-btn" id="theme" aria-label="Switch light or dark theme">☀</button>
 <button class="icon-btn menu" id="menu" aria-label="Open menu">☰</button>
 </div></div></nav>
-<header class="page-head"><div class="wrap">
+<header class="page-head"><div class="glow"><i></i><i></i></div><div class="dots"></div><div class="wrap">
 <span class="kicker">Experience</span>
-<h1>Where I've shipped</h1>
+<h1>Where I've <span class="grad">shipped</span></h1>
 <p class="lead">From Android apps to SoC drivers to neural models on microcontrollers, each role moved me closer to the hardware.</p>
-<div class="legend" style="margin-top:22px"><span class="tag t-ai">On-device AI</span><span class="tag t-fw">Firmware and RTOS</span><span class="tag t-drv">Drivers and Linux</span><span class="tag t-iot">Mobile and IoT</span></div>
+<div class="legend" style="margin-top:20px"><span class="tag t-ai">On-device AI</span><span class="tag t-fw">Firmware and RTOS</span><span class="tag t-drv">Drivers and Linux</span><span class="tag t-iot">Mobile and IoT</span></div>
 </div></header>
 
 <section><div class="wrap">
 <div class="tl">
 
-<div class="job" style="--c:var(--ai)">
+<div class="job reveal" style="--c:var(--ai)">
+<span class="logo" data-mono="H"><img src="assets/logos/hitachi.png" alt="Hitachi logo"></span>
+<div class="body">
 <div class="when">June 2026 - December 2026 · Santa Clara, CA</div>
 <h3>Hitachi America, Ltd.</h3>
 <div class="role">Embedded AI Engineer</div>
@@ -49,9 +52,11 @@
 <li>Root-caused an intermittent DMA buffer-swap race that breakpoints masked, using timestamped tracing; verified the fix with soak tests.</li>
 </ul>
 <div class="meta"><span class="tag t-ai">NPU</span><span class="tag t-ai">PyTorch</span><span class="tag t-fw">FreeRTOS</span><span class="tag t-fw">DMA</span><span class="tag t-drv">Board bring-up</span></div>
-</div>
+</div></div>
 
-<div class="job" style="--c:var(--fw)">
+<div class="job reveal" style="--c:var(--fw)">
+<span class="logo" data-mono="M"><img src="assets/logos/moschip.png" alt="MosChip logo"></span>
+<div class="body">
 <div class="when">May 2024 - August 2024 · Hyderabad, India</div>
 <h3>MosChip Technologies</h3>
 <div class="role">Embedded Software Engineer</div>
@@ -62,27 +67,27 @@
 <li>Built debug tooling around oscilloscopes, logic analyzers, JTAG, and GDB, cutting recurring issue-resolution time by 30 percent.</li>
 </ul>
 <div class="meta"><span class="tag t-drv">PCIe</span><span class="tag t-drv">SPI · I2C · UART</span><span class="tag t-fw">ISR design</span><span class="tag t-drv">FPGA</span></div>
-</div>
+</div></div>
 
-<div class="job" style="--c:var(--drv)">
+<div class="job reveal" style="--c:var(--drv)">
+<span class="logo" data-mono="R"><img src="assets/logos/recordent.png" alt="Recordent logo"></span>
+<div class="body">
 <div class="when">September 2022 - May 2023 · Hyderabad, India</div>
 <h3>Recordent Pvt. Ltd.</h3>
 <div class="role">Embedded Software Engineer</div>
-<ul>
-<li>Built FreeRTOS firmware and GPIO, I2C, SPI, and UART drivers in C on ARM Cortex-M, fixing timing and concurrency bugs.</li>
-</ul>
+<ul><li>Built FreeRTOS firmware and GPIO, I2C, SPI, and UART drivers in C on ARM Cortex-M, fixing timing and concurrency bugs.</li></ul>
 <div class="meta"><span class="tag t-fw">FreeRTOS</span><span class="tag t-drv">ARM Cortex-M</span></div>
-</div>
+</div></div>
 
-<div class="job" style="--c:var(--iot)">
+<div class="job reveal" style="--c:var(--iot)">
+<span class="logo" data-mono="L"><img src="assets/logos/lava.png" alt="Lava International logo"></span>
+<div class="body">
 <div class="when">May 2021 - April 2022 · Mumbai, India</div>
 <h3>Lava International</h3>
 <div class="role">Software Engineer</div>
-<ul>
-<li>Built a multi-threaded Android app that cut transaction time by 50 percent and raised engagement by 40 percent.</li>
-</ul>
-<div class="meta"><span class="tag t-iot">Android</span><span class="tag t-iot">Multi-threading</span></div>
-</div>
+<ul><li>Built a multi-threaded Android app in Kotlin and Java that cut transaction time by 50 percent and raised engagement by 40 percent.</li></ul>
+<div class="meta"><span class="tag t-iot">Android</span><span class="tag t-iot">Kotlin · Java</span></div>
+</div></div>
 
 </div>
 <div class="btns"><a class="btn primary" href="Vedang_Sakxena_Resume.pdf" target="_blank" rel="noopener">Download full resume</a><a class="btn" href="projects.html">See projects</a></div>
